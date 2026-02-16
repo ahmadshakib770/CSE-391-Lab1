@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <title>Hobbies & Activities | Shaekh Ahmad Shakib</title>
+    </head>
+    <body>
+        <header>
+            <div class="header-bg"></div>
+            <div class="container header-content">
+                <h1>Hobbies & Extracurricular Activities</h1>
+                <p class="tagline">Beyond coding and academics</p>
+
+                <div class="nav">
+                    <a href="index.html" class="nav-item">Back to Home</a>
+                    <a href="index.html#personal-info" class="nav-item">Personal Info</a>
+                    <a href="index.html#education" class="nav-item">Education</a>
+                    <a href="index.html#skills" class="nav-item">Skills</a>
+                    <a href="index.html#contact" class="nav-item">Contact</a>
+                </div>
+            </div>
+        </header>
+
+        <section id="hobbies">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-number">01</span>
+                    <h2>Hobbies</h2>
+                </div>
+
+                <div class="grid">
+                    <div class="card">
+                        <h3>Photography</h3>
+                        <p>I enjoy capturing moments through photography. It helps me see the world from different perspectives and appreciate the beauty in everyday life.</p>
+                        <div style="margin-top: 16px;">
+                            <h4 style="font-size: 0.95rem; margin-bottom: 8px; color: var(--text);">Sample Photos:</h4>
+                            <div style="display: flex; flex-direction: column; gap: 8px;">
+                                <a href="https://drive.google.com/file/d/1HjonX3NhrFdtkpiaXS6NH1sAF95oEuOC/view?usp=sharing" target="_blank" class="link">Photo 1 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M5 12h14M12 5l7 7-7 7" /></svg></a>
+                                <a href="https://drive.google.com/file/d/19f9kBlVoOVTkWZHA0LULjYPbnNq-pInL/view?usp=sharing" target="_blank" class="link">Photo 2 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M5 12h14M12 5l7 7-7 7" /></svg></a>
+                                <a href="https://drive.google.com/file/d/1PRc111yOS32IbdUNIWxXhCoJaH5FFHkr/view?usp=sharing" target="_blank" class="link">Photo 3 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M5 12h14M12 5l7 7-7 7" /></svg></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <h3>Watching Movies</h3>
+                        <p>Movies are my way of relaxing and exploring different stories. I love watching various genres and learning from creative storytelling.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="extracurricular">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-number">02</span>
+                    <h2>Extracurricular Activities</h2>
+                </div>
+
+                <div class="card">
+                    <h3>Competitive Esports Player</h3>
+                    <p>I am a competitive esports player with experience in multiple professional teams. My gaming journey has taught me teamwork, strategy, and quick decision-making.</p>
+
+                    <div style="margin-top: 24px;">
+                        <h4 style="font-size: 1.1rem; margin-bottom: 12px; color: var(--text);">Teams</h4>
+                        <ul style="list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px;">
+                            <li class="pill">Vanquished Praadox Gaming</li>
+                            <li class="pill">Sabertooth Wolves</li>
+                        </ul>
+                    </div>
+
+                    <div style="margin-top: 24px;">
+                        <h4 style="font-size: 1.1rem; margin-bottom: 12px; color: var(--text);">Games</h4>
+                        <ul style="list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px;">
+                            <li class="pill">CS:GO</li>
+                            <li class="pill">Valorant</li>
+                        </ul>
+                    </div>
+
+                    <div style="margin-top: 24px;">
+                        <h4 style="font-size: 1.1rem; margin-bottom: 12px; color: var(--text);">Achievements</h4>
+                        <p style="color: var(--text-secondary);">
+                            <strong style="color: var(--accent);">Winner -</strong> <a href="https://fb.me/e/46vhZUl6S" target="_blank" style="color: var(--accent); text-decoration: underline;">3rd Intra Cantonment E-sports Tournament 2019</a>
+                        </p>
+                        <p style="color: var(--text-secondary); margin-top: 8px;">
+                            Participated in multiple tournaments across different games and platforms.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <div class="container">
+                <p>© <span id="year"></span> Shaekh Ahmad Shakib. All rights reserved.</p>
+                <p style="margin-top: 8px;">Page last modified: <span id="last-modified"></span></p>
+            </div>
+        </footer>
+
+        <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            document.getElementById('year').textContent = new Date().getFullYear();
+            document.getElementById('last-modified').textContent = new Date(document.lastModified).toLocaleDateString();
+        });
+        </script>
+    </body>
+</html>
